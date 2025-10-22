@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Bucin Interaktif 💖</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      text-align: center;
+      padding: 50px;
+      color: #fff;
+    }
+
+    h1 {
+      font-size: 3em;
+      animation: glow 1s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #fff; }
+      to   { text-shadow: 0 0 20px #ff6b81, 0 0 30px #ff6b81; }
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      background-color: #ff6b81;
+      border: none;
+      border-radius: 10px;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s ease;
+      margin-top: 30px;
+    }
+
+    button:hover {
+      background-color: #ff4757;
+      transform: scale(1.1);
+    }
+
+    /* === POPUP STYLE === */
+    .popup {
+      display: none;
+      position: fixed;
+      z-index: 999;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.6);
+    }
+
+    .popup-content {
+      background-color: #fff;
+      color: #333;
+      margin: 15% auto;
+      padding: 30px;
+      border-radius: 15px;
+      width: 80%;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    .popup-content h2 {
+      color: #ff6b81;
+    }
+
+    .close-btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #ff6b81;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .close-btn:hover {
+      background-color: #ff4757;
+    }
+
+  </style>
+</head>
+<body>
+
+  <h1>Hai, Cintaku 💕</h1>
+  <p>Ada sesuatu buat kamu nih 😚</p>
+
+  <button onclick="bukaPopup()">Klik untuk lihat 💌</button>
+
+  <!-- POPUP -->
+  <div class="popup" id="popupCinta">
+    <div class="popup-content">
+      <h2>💖 Untuk Kamu 💖</h2>
+      <p>Aku cuma mau bilang...<br><strong>AKU SAYANG KAMU BANGET!!! 😘</strong></p>
+      <button class="close-btn" onclick="tutupPopup()">Tutup</button>
+    </div>
+  </div>
+
+  <script>
+    function bukaPopup() {
+      document.getElementById("popupCinta").style.display = "block";
+    }
+
+    function tutupPopup() {
+      document.getElementById("popupCinta").style.display = "none";
+    }
+  </script>
+
+</body>
+</html>
